@@ -3,7 +3,7 @@ titulo: "Índice por fase da contratação"
 tipo: "Índice"
 assunto: "Mapa dos arquivos da base por fase da contratação, com a Lei 14.133/2021 como eixo"
 status: "vigente"
-gerado_em: 2026-11-18
+gerado_em: 2026-11-26
 gerado_por: "docs/controle/indice/gerar_indice_por_fase.py"
 tags: [indice, fases, navegacao]
 ---
@@ -21,14 +21,14 @@ tags: [indice, fases, navegacao]
 - Cada descrição foi conferida no **corpo** do arquivo, não no front-matter, que tem erros conhecidos (Apêndice A).
 - Arquivos com conteúdo trocado, duplicados ou fora do escopo ficaram de fora de propósito (Apêndices A e C).
 
-**Números:** 456 arquivos ligados (5 só locais), em 17 seções por fase, 5 temas transversais e 8 tipos de objeto.
+**Números:** 457 arquivos ligados (5 só locais), em 17 seções por fase, 5 temas transversais e 8 tipos de objeto.
 
 ## Mapa rápido
 
 | Seção | Lei 14.133 | Links |
 |---|---|---|
 | [0. Base legal comum (consulta em todas as fases)](#fase-0) | Lei 14.133/2021 (íntegra) | 35 |
-| [1. Governança, PCA e agentes públicos](#fase-1) | Lei 14.133, art. 11, parágrafo único | 31 |
+| [1. Governança, PCA e agentes públicos](#fase-1) | Lei 14.133, art. 11, parágrafo único | 32 |
 | [2. Formalização da demanda (DFD)](#fase-2) | Lei 14.133, art. 18, caput | 5 |
 | [3. Estudo Técnico Preliminar (ETP)](#fase-3) | Lei 14.133, art. 6º, XX | 15 |
 | [4. Gestão de riscos](#fase-4) | Lei 14.133, art. 18, X | 8 |
@@ -118,7 +118,8 @@ Mais: [Temas transversais](#temas-transversais) · [Por tipo de objeto](#por-tip
 - [Ato PGJ 1.414/2024 — agentes de contratação, equipe de apoio e comissão](<01_Normativos_Vigentes/03_MPPI/Atos/Ato PGJMPPI - n1414.0 - 2024.md>)
 - [Ato PGJ 1.448/2024 — agentes públicos da contratação](<01_Normativos_Vigentes/03_MPPI/Atos/Ato PGJMPPI - n1448.0 - 2024.md>)
 - [Ato PGJ 479/2014 — estrutura e atribuições das unidades administrativas do MPPI (alterado pelos Atos 1.106/2021, 1.180/2022 e 1.480/2025)](<01_Normativos_Vigentes/03_MPPI/Atos/Ato PGJ 0479.2014 - Estrutura e Organizacao Administrativa do MPPI.md>)
-- [Portaria PGJ 5.644/2025 — designação de agentes de contratação e pregoeiros](<01_Normativos_Vigentes/03_MPPI/Portarias/Portaria PGJ 5644.2025 - Agentes de Contratação e Pregoeiro.md>)
+- [Portaria PGJ 5.253/2026 — designação de agentes de contratação, pregoeiros e equipe de apoio (vigente; revoga a Portaria 5.644/2025)](<01_Normativos_Vigentes/03_MPPI/Portarias/Portaria PGJ 5253.2026 - Agentes de Contratação e Pregoeiro.md>)
+- [Portaria PGJ 5.644/2025 — designação de agentes de contratação e pregoeiros (revogada pela Portaria 5.253/2026)](<01_Normativos_Vigentes/03_MPPI/Portarias/Portaria PGJ 5644.2025 - Agentes de Contratação e Pregoeiro.md>)
 - [Portaria PGJ 4.337/2024 — agente de contratação e pregoeiro](<01_Normativos_Vigentes/03_MPPI/Portarias/Portaria PGJ 4337.2024 - Agente de Contratação e Pregoeiro.md>)
 - [Portaria PGJ 1.318/2026 — equipe de planejamento (art. 18)](<01_Normativos_Vigentes/03_MPPI/Portarias/Portaria PGJ 1318.2026 - Equipe de Planejamento.md>)
 - [Portaria PGJ 2.067/2026 — equipe de planejamento (art. 18)](<01_Normativos_Vigentes/03_MPPI/Portarias/PORTARIA_PGJPI_NA___2067.2026___Equipe_de_planejamento.md>)
