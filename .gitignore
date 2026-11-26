@@ -25,3 +25,7 @@ Thumbs.db
 05_Doutrina_e_Biblioteca/Suprimento_de_Fundos/32-Custos de uma licita*.md
 05_Doutrina_e_Biblioteca/Suprimento_de_Fundos/Voc* sabe quanto custa uma licita*.md
 05_Doutrina_e_Biblioteca/Suprimento_de_Fundos/QUANTO CUSTA UMA LICITA*.md
+
+# Cache de bytecode Python
+__pycache__/
+*.pyc
