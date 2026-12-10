@@ -26,6 +26,9 @@ Thumbs.db
 05_Doutrina_e_Biblioteca/Suprimento_de_Fundos/Voc* sabe quanto custa uma licita*.md
 05_Doutrina_e_Biblioteca/Suprimento_de_Fundos/QUANTO CUSTA UMA LICITA*.md
 
+# Roteiro com nome e matricula do usuario: so no clone local, fora do GitHub (decisao do usuario, 2026-12-10)
+03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiro_Falas_Sessao_Publica_Dispensa_Eletronica.md
+
 # Cache de bytecode Python
 __pycache__/
 *.pyc

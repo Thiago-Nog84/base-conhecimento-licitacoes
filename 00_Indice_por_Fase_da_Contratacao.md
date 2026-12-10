@@ -21,7 +21,7 @@ tags: [indice, fases, navegacao]
 - Cada descrição foi conferida no **corpo** do arquivo, não no front-matter, que tem erros conhecidos (Apêndice A).
 - Arquivos com conteúdo trocado, duplicados ou fora do escopo ficaram de fora de propósito (Apêndices A e C).
 
-**Números:** 457 arquivos ligados (5 só locais), em 17 seções por fase, 5 temas transversais e 8 tipos de objeto.
+**Números:** 458 arquivos ligados (6 só locais), em 17 seções por fase, 5 temas transversais e 8 tipos de objeto.
 
 ## Mapa rápido
 
@@ -38,7 +38,7 @@ tags: [indice, fases, navegacao]
 | [8. Fase externa: edital, publicidade e sessão](#fase-8) | Lei 14.133, art. 17 (fases) | 22 |
 | [9. Julgamento das propostas e habilitação](#fase-9) | Lei 14.133, arts. 59-61 (julgamento) | 11 |
 | [10. Recursos, adjudicação e homologação](#fase-10) | Lei 14.133, arts. 164-168 (impugnações e recursos) | 3 |
-| [11. Contratação direta (dispensa e inexigibilidade)](#fase-11) | Lei 14.133, arts. 72-75 | 59 |
+| [11. Contratação direta (dispensa e inexigibilidade)](#fase-11) | Lei 14.133, arts. 72-75 | 60 |
 | [12. Procedimentos auxiliares e Sistema de Registro de Preços](#fase-12) | Lei 14.133, arts. 78-88 (credenciamento, pré-qualificação, PMI, SRP, registro cadastral) | 45 |
 | [13. Formalização, gestão e fiscalização do contrato](#fase-13) | Lei 14.133, arts. 89-95 (formalização) | 26 |
 | [14. Alterações, prorrogação, reequilíbrio e extinção](#fase-14) | Lei 14.133, arts. 104-114 (prerrogativas e duração) | 17 |
@@ -439,6 +439,7 @@ Mais: [Temas transversais](#temas-transversais) · [Por tipo de objeto](#por-tip
 - [MPPI — POP dispensa de licitação (POP-CLC-02)](<01_Normativos_Vigentes/03_MPPI/POP's Contratação Direta/POP - Contratacao por Dispensa de Licitacao (POP-CLC-02, rev. 05.02.2025).md>)
 - [MPPI — roteiro de dispensa (lista de documentos 2024)](<03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiros_CLC/Roteiro - Dispensa (lista de documentos 2024).md>)
 - [MPPI — roteiro de dispensa eletrônica](<03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiros_CLC/Roteiro - Dispensa Eletronica.md>)
+- [MPPI — roteiro de falas e mensagens da sessão pública da dispensa eletrônica](<03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiro_Falas_Sessao_Publica_Dispensa_Eletronica.md>) *(só local)*
 - [MPPI — roteiro de dispensa sem disputa](<03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiros_CLC/Roteiro - Dispensa sem Disputa.md>)
 - [MPPI — roteiro de inexigibilidade](<03_Modelos_e_Minutas/Modelos_MPPI_CLC/Roteiros_CLC/Roteiro - Inexigibilidade.md>)
 - [Modelo de termo de justificativa de dispensa sem disputa](<05_Doutrina_e_Biblioteca/Biblioteca_Manuais_e_Cursos/Modelo - Termo de Justificativa de Dispensa sem Disputa.md>)
